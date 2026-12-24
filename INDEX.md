@@ -1,0 +1,6 @@
+# INDEX — Komentár k vyhláške Úradu pre reguláciu sieťových odvetví č. 208/2023 Z. z., ktorou sa ustanovujú pravidlá pre fungovanie vnútorného trhu s plynom, obsahové náležitosti prevádzkového poriadku prevádzkovateľa siete a prevádzkovateľa zásobníka a rozsah obchodných podmienok, ktoré sú súčasťou prevádzkového poriadku prevádzkovateľa siete
+
+- [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
+- [01-predmet-pojmy-pristup-pripojenie-preprava-distribucia-dodavka.md](01-predmet-pojmy-pristup-pripojenie-preprava-distribucia-dodavka.md) — Kapitola komentára 01: Predmet úpravy a pojmy; Prístup do siete, pripojenie, preprava, distribúcia, uskladňovanie a dodávka plynu (§ 1 – § 20)
+- [02-odchylky-vyvazovanie-dispecing-zmena-dodavatela-zmluvy.md](02-odchylky-vyvazovanie-dispecing-zmena-dodavatela-zmluvy.md) — Kapitola komentára 02: Odchýlky a vyvažovanie; Zverejňovanie informácií a preťaženie; Plynárenský dispečing; Zmena dodávateľa, dodávka poslednej inštancie, zmluvy a závislí odberatelia (§ 21 – § 41)
+- [03-prevadzkove-poriadky-udaje-zaverecne-ustanovenia-prilohy.md](03-prevadzkove-poriadky-udaje-zaverecne-ustanovenia-prilohy.md) — Kapitola komentára 03: Prevádzkové poriadky; Uchovávanie a poskytovanie údajov; Prechodné a záverečné ustanovenia a prílohy (§ 42 – § 46, Príloha č. 1 – Príloha č. 5)
